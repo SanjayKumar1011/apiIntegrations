@@ -1,0 +1,4 @@
+venv/
+apiIntegration/__pycache__/
+basicAPi/__pycache__/   
+basicAPi/migrations/
