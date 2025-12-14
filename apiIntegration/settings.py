@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'basicAPi',
     'rest_framework',
+    'githubApi',
 ]
 
 MIDDLEWARE = [
