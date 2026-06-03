@@ -1,5 +1,26 @@
 venv/
-apiIntegration/__pycache__/
-basicAPi/__pycache__/   
-basicAPi/migrations/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+*.log
+logs/
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Secrets
 .env
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
